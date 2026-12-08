@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Obsidian per-device state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# AI agent scratch data
+.agents/
+
+# Instructor's lecture slides (copyrighted course material, not ours to redistribute)
+Sources/Lecture Slides/
+
+# Empty scratch files
+Untitled*.canvas
+Untitled*.base

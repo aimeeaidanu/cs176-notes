@@ -1,0 +1,30 @@
+{
+	"nodes":[
+		{"id":"home","type":"file","file":"CS 176 - Start Here.md","x":0,"y":0,"width":420,"height":190},
+		{"id":"foundation","type":"file","file":"Concepts/Indexing and Alignment.md","x":0,"y":310,"width":420,"height":260},
+		{"id":"wrangle","type":"file","file":"Concepts/Data Wrangling.md","x":540,"y":0,"width":420,"height":190},
+		{"id":"select","type":"file","file":"Concepts/Selecting and Filtering Data.md","x":0,"y":700,"width":420,"height":250},
+		{"id":"clean","type":"file","file":"Concepts/Missing Data.md","x":540,"y":310,"width":420,"height":260},
+		{"id":"transform","type":"file","file":"Concepts/Data Transformation.md","x":1080,"y":310,"width":420,"height":260},
+		{"id":"combine","type":"file","file":"Concepts/Merging and Joins.md","x":540,"y":700,"width":420,"height":250},
+		{"id":"summarize","type":"file","file":"Concepts/Grouping and Aggregation.md","x":1080,"y":700,"width":420,"height":250},
+		{"id":"reshape","type":"file","file":"Concepts/Pivoting and Reshaping.md","x":1620,"y":700,"width":420,"height":250},
+		{"id":"visualize","type":"file","file":"Concepts/Choosing a Plot.md","x":1080,"y":1080,"width":420,"height":250},
+		{"id":"worked","type":"file","file":"Worked Example - Student Scores.md","x":0,"y":1080,"width":420,"height":250}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"home","fromSide":"bottom","toNode":"foundation","toSide":"top","toEnd":"arrow","label":"start with labels"},
+		{"id":"e1","fromNode":"home","fromSide":"right","toNode":"wrangle","toSide":"left","toEnd":"arrow","label":"preparation workflow"},
+		{"id":"e2","fromNode":"foundation","fromSide":"bottom","toNode":"select","toSide":"top","toEnd":"arrow","label":"choose records"},
+		{"id":"e3","fromNode":"wrangle","fromSide":"bottom","toNode":"clean","toSide":"top","toEnd":"arrow","label":"check missing values"},
+		{"id":"e4","fromNode":"select","fromSide":"right","toNode":"combine","toSide":"left","toEnd":"arrow","label":"match relevant tables"},
+		{"id":"e5","fromNode":"clean","fromSide":"right","toNode":"transform","toSide":"left","toEnd":"arrow","label":"make values comparable"},
+		{"id":"e6","fromNode":"clean","fromSide":"bottom","toNode":"combine","toSide":"top","toEnd":"arrow","label":"join can reveal missing data"},
+		{"id":"e7","fromNode":"transform","fromSide":"bottom","toNode":"summarize","toSide":"top","toEnd":"arrow","label":"summarize transformed values"},
+		{"id":"e8","fromNode":"combine","fromSide":"right","toNode":"summarize","toSide":"left","toEnd":"arrow","label":"compute group statistics"},
+		{"id":"e9","fromNode":"summarize","fromSide":"right","toNode":"reshape","toSide":"left","toEnd":"arrow","label":"rearrange summaries"},
+		{"id":"e10","fromNode":"summarize","fromSide":"bottom","toNode":"visualize","toSide":"top","toEnd":"arrow","label":"plot group results"},
+		{"id":"e11","fromNode":"reshape","fromSide":"bottom","toNode":"visualize","toSide":"right","toEnd":"arrow","label":"arrange for comparison"},
+		{"id":"e12","fromNode":"worked","fromSide":"right","toNode":"visualize","toSide":"left","toEnd":"arrow","label":"complete example"}
+	]
+}
