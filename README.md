@@ -1,6 +1,6 @@
 # CS 176 Notes
 
-My personal [Obsidian](https://obsidian.md) notes for CS 176 (data wrangling and visualization with pandas and Matplotlib).
+My personal [Obsidian](https://obsidian.md) notes for Purdue CS 176 (data wrangling and visualization with pandas and Matplotlib).
 
 **Start here:** [CS 176 - Start Here](CS%20176%20-%20Start%20Here.md)
 
